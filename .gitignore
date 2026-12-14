@@ -1,0 +1,26 @@
+# Local footage, review workspaces and legacy experiments
+/games/
+/videos/
+/test_frames/
+/gemini_test_results*.json
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.mts
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+*.bundle
+*.zip
+.env*
+.claude/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db

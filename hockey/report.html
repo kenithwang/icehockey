@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{name} · 冰球复盘</title>
+<style>
+*{{box-sizing:border-box}}body{{margin:0;background:#f4f7fa;color:#182f42;font:16px/1.65 system-ui,sans-serif}}
+main{{width:min(960px,92%);margin:36px auto}} header{{background:#102d42;color:#fff;padding:28px;border-left:6px solid #16b8ab}}
+h1{{font-size:2rem;margin:8px 0;overflow-wrap:anywhere}}h2{{font-size:1.25rem;margin-top:32px}}
+header span,time{{font:600 14px/1.7 ui-monospace,monospace;letter-spacing:.03em}}header span,header a{{color:#7aefe0}}
+a{{color:#006965;white-space:nowrap;font-weight:600}}p{{margin:6px 0;color:#546776}}header p{{color:#d5e0ea}}
+article{{display:flex;align-items:baseline;gap:22px;padding:18px;background:white;border-bottom:1px solid #dbe5ea}}
+article div{{flex:1;overflow-wrap:anywhere}}small{{margin-left:1em;color:#00776a}}.candidate{{color:#9a4c00}}
+@media(max-width:560px){{article{{display:block}}small{{display:block;margin:0}}main{{margin:12px auto}}}}
+</style>
+<main><header><span>ICE HOCKEY　/　录像复盘</span><h1>{name}</h1>
+<p>已分析 {done} / {total} 段　·　待核实 {pending} 条</p>
+<div>{stats}</div>{reel} {notice}</header>
+<h2>事件时间线</h2><p>时间从录像开头算起。统计仅含已分析片段中标为已确认的事件。</p>
+{rows}<h2>逐段摘要</h2>{summaries}</main></html>

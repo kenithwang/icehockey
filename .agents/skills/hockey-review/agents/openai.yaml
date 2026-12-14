@@ -1,0 +1,4 @@
+interface:
+  display_name: "冰球录像复盘"
+  short_description: "用本机录像分段复盘冰球比赛，核查进球并导出精彩片段和时间线"
+  default_prompt: "请使用 $hockey-review 复盘这场冰球录像，先分析前五分钟并给出可回放的证据。"
